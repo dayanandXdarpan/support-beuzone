@@ -1,45 +1,37 @@
-# BEU Zone Support & Documentation
+# 🎓 BEU Zone
 
-Welcome to the central support repository for **BEU Zone**. This repository is dedicated to issue tracking, documentation, and general project information. **No code resides here.**
-
-## 🔗 Project Repositories
-
-| Component | Repository | Live URL |
-| :--- | :--- | :--- |
-| **Frontend** | [beuzone-frontend](https://github.com/dayanandXdarpan/beuzone-frontend) | [beu-bih.vercel.app](https://beu-bih.vercel.app) |
-| **Backend** | [beuzone-backend](https://github.com/dayanandXdarpan/beuzone-backend) | [API Health Check](https://beuzone-lc8mn.ondigitalocean.app/health) |
-
-## 🚀 Domains
-The platform is accessible via:
-- https://beu-bih.vercel.app
-- https://beuzone.in
-- https://beuresult.in
-
-## 🛠️ Configuration Overview
-
-### Backend (DigitalOcean)
-- **Repo**: `beuzone-backend`
-- **Environment**: Node.js
-- **Key Vars**: `CLIENT_URL` (comma-separated domains), `SUPABASE_URL`, `ADMIN_SECRET`.
-
-### Frontend (Vercel)
-- **Repo**: `beuzone-frontend`
-- **Environment**: Vite + React
-- **Key Vars**: `VITE_API_URL` (points to DigitalOcean backend).
-
-## 🐛 Reporting Issues
-
-Please use the **Issues** tab in this repository to report:
-1. **Bugs**: Something isn't working as expected.
-2. **Feature Requests**: Ideas for new functionality.
-3. **Question**: General queries about the platform.
-
-### Issue Format
-When reporting a bug, please include:
-- **Description**: What went wrong?
-- **Steps to Reproduce**: How can we see the error?
-- **Screenshots**: If applicable.
-- **Environment**: Mobile/Desktop, Browser type.
+### The Ultimate Hub for BEU Students
+**Results • Community • Updates • Resources**
 
 ---
-*Maintained by [dayanandXdarpan](https://github.com/dayanandXdarpan)*
+
+## 🚀 Start Using BEU Zone
+
+Visit the platform here:
+## [👉 beuzone.in](https://beuzone.in)
+*(Also accessible at [beu-bih.vercel.app](https://beu-bih.vercel.app))*
+
+---
+
+## ✨ Features
+- **⚡ Fast Results**: Check your university results instantly without server downtimes.
+- **🗣️ Community**: Connect with other students, share notes, and discuss topics.
+- **📅 Exam Updates**: Get the latest schedules and notifications.
+- **📊 Analytics**: Visualize your performance over semesters.
+
+---
+
+## 🐞 Found a Bug? Have a Feature Request?
+
+We want to make BEU Zone better for **YOU**. If you encounter any issues or have ideas:
+
+1. Go to the **[Issues Tab](https://github.com/dayanandXdarpan/support-beuzone/issues)** of this repository.
+2. Click **New Issue**.
+3. Choose **Bug Report** or **Feature Request**.
+4. Describe what happened or what you'd like to see!
+
+> **Note**: This repository is dedicated to support and feedback.
+
+---
+
+*Made with ❤️ for the BEU Student Community*
